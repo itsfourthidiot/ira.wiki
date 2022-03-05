@@ -3,6 +3,7 @@
 ***
 
 ### * Backend
+* [Back-end API documentation](https://github.com/fourth-idiot/ira/wiki/REST-API-Documentation)
 * Front-End routes issue created by go-embed fixed by creating a middleware. [#35](https://github.com/fourth-idiot/ira/issues/35)
 * Course creation by the instructor [#33](https://github.com/fourth-idiot/ira/issues/33)
 * Course content Video upload to AWS S3 bucket and its path is stored into the database.[#3](https://github.com/fourth-idiot/ira/issues/3)
