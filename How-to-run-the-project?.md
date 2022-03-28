@@ -18,4 +18,4 @@ AWS_REGION=
 ```
 * Build the back-end application along with front-end assets embedded in it using `go build`.
 * Run the application using `./ira`.
-* Access the application by running `http://localhost:8080/` in your browser
+* Access the application by running `http://localhost:8080/` in your browser.
