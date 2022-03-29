@@ -15,3 +15,4 @@ Welcome to the ira wiki!
   * [Get course details](https://github.com/fourth-idiot/ira/wiki/Get-course-details)
   * [Get module details](https://github.com/fourth-idiot/ira/wiki/Get-module-details)
   * [Check if the student is enrolled in a course](https://github.com/fourth-idiot/ira/wiki/Check-if-student-is-enrolled)
+  * [Enroll a student into a particular course](https://github.com/fourth-idiot/ira/wiki/Enroll-a-student-into-a-particular-course)
