@@ -14,3 +14,4 @@ Welcome to the ira wiki!
   * [Add video module to the course](https://github.com/fourth-idiot/ira/wiki/Add-video-module-to-the-course)
   * [Get course details](https://github.com/fourth-idiot/ira/wiki/Get-course-details)
   * [Get module details](https://github.com/fourth-idiot/ira/wiki/Get-module-details)
+  * [Check if the student is enrolled in a course](https://github.com/fourth-idiot/ira/wiki/Check-if-student-is-enrolled)
