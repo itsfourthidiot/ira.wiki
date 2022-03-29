@@ -11,3 +11,4 @@ Welcome to the ira wiki!
   * [Create a course](https://github.com/fourth-idiot/ira/wiki/Create-a-course)
   * [Add video module to the course](https://github.com/fourth-idiot/ira/wiki/Add-video-module-to-the-course)
   * [Get course details](https://github.com/fourth-idiot/ira/wiki/Get-course-details)
+  * [Get module details](https://github.com/fourth-idiot/ira/wiki/Get-module-details)
