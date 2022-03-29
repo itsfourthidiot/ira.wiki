@@ -4,6 +4,8 @@ Returns the course details for the course with a valid course id.
 
 **URL:** `/courses/:courseId`
 
+**URL Parameters** : `courseId=[integer]` where `courseId` is the ID of the course to which module needs to be added.
+
 **Method:** `GET`
 
 **Authorization required:** No
