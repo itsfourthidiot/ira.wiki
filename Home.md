@@ -7,3 +7,4 @@ Welcome to the ira wiki!
 * Back-end API documentation:
   * [Create an instructor account](https://github.com/fourth-idiot/ira/wiki/Create-an-instructor-account)
   * [Login to an instructor account](https://github.com/fourth-idiot/ira/wiki/Login-to-an-instructor-account)
+  * [Create a course](https://github.com/fourth-idiot/ira/wiki/Create-a-course)
