@@ -10,3 +10,4 @@ Welcome to the ira wiki!
   * [Get the list of courses created by an instructor](https://github.com/fourth-idiot/ira/wiki/Get-the-list-of-courses-created-by-an-instructor)
   * [Create a course](https://github.com/fourth-idiot/ira/wiki/Create-a-course)
   * [Add video module to the course](https://github.com/fourth-idiot/ira/wiki/Add-video-module-to-the-course)
+  * [Get course details](https://github.com/fourth-idiot/ira/wiki/Get-course-details)
