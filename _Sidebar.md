@@ -1,1 +1,0 @@
-[How to run the project?](https://github.com/fourth-idiot/ira/wiki/How-to-run-the-project%3F)
