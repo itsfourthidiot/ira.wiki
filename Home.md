@@ -11,6 +11,7 @@ Welcome to the ira wiki!
   * [Login to a student account](https://github.com/fourth-idiot/ira/wiki/Login-to-a-student-account)
   * [Get the list of courses created by an instructor](https://github.com/fourth-idiot/ira/wiki/Get-the-list-of-courses-created-by-an-instructor)
   * [Create a course](https://github.com/fourth-idiot/ira/wiki/Create-a-course)
+  * [Get course description](https://github.com/fourth-idiot/ira/wiki/get-course-description)
   * [Add video module to the course](https://github.com/fourth-idiot/ira/wiki/Add-video-module-to-the-course)
   * [Get course details](https://github.com/fourth-idiot/ira/wiki/Get-course-details)
   * [Get module details](https://github.com/fourth-idiot/ira/wiki/Get-module-details)
