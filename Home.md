@@ -15,6 +15,7 @@ Welcome to the ira wiki!
   * [Get course description](https://github.com/fourth-idiot/ira/wiki/get-course-description)
   * [Update the course description by an instructor](https://github.com/fourth-idiot/ira/wiki/Update-the-course-description-by-an-instructor)
   * [Add video module to the course](https://github.com/fourth-idiot/ira/wiki/Add-video-module-to-the-course)
+*[Add quiz module to the course](https://github.com/fourth-idiot/ira/wiki/Create-new-quiz-module)
   * [Get course details](https://github.com/fourth-idiot/ira/wiki/Get-course-details)
   * [Get module details](https://github.com/fourth-idiot/ira/wiki/Get-module-details)
   * [Check if the student is enrolled in a course](https://github.com/fourth-idiot/ira/wiki/Check-if-student-is-enrolled)
