@@ -7,6 +7,7 @@
   * [Login to an instructor account](https://github.com/fourth-idiot/ira/wiki/Login-to-an-instructor-account)
   * [Create a student account](https://github.com/fourth-idiot/ira/wiki/Create-a-student-account)
   * [Login to a student account](https://github.com/fourth-idiot/ira/wiki/Login-to-a-student-account)
+  * [Get the list of all courses](https://github.com/fourth-idiot/ira/wiki/Get-the-list-of-all-courses)
   * [Get the list of courses created by an instructor](https://github.com/fourth-idiot/ira/wiki/Get-the-list-of-courses-created-by-an-instructor)
   * [Create a course](https://github.com/fourth-idiot/ira/wiki/Create-a-course)
   * [Get course description](https://github.com/fourth-idiot/ira/wiki/get-course-description)
