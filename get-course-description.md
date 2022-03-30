@@ -10,18 +10,9 @@ Returns json  with course details
 
 ## Success Response
 
-### Condition: If Student is Enrolled in the course
 
-**Code** : `200 Ok`
 
-**Example:**
 
-```json
-{
-    "isEnrolled": true
-}
-
-```
 ### Condition: when instructor gets course description
 **Code** : `200 Ok`
 
