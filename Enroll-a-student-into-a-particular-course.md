@@ -2,7 +2,7 @@
 
 Returns json with Enrollment details
 
-**URL:** `student/course/<courseId>/enroll`
+**URL:** `student/course/:courseId/enroll`
 
 **Method:** `POST`
 
