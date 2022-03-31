@@ -2,7 +2,7 @@
 
 Returns json with isEnrolled parameter as True or False
 
-**URL:** `student/course/<courseId>/enroll`
+**URL:** `student/course/:courseId/enroll`
 
 **Method:** `GET`
 
