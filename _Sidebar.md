@@ -10,6 +10,7 @@
   * [Get the list of all courses](https://github.com/fourth-idiot/ira/wiki/Get-the-list-of-all-courses)
   * [Get the list of courses created by an instructor](https://github.com/fourth-idiot/ira/wiki/Get-the-list-of-courses-created-by-an-instructor)
   * [Create a course](https://github.com/fourth-idiot/ira/wiki/Create-a-course)
+  * [Publish a course](https://github.com/fourth-idiot/ira/wiki/Publishing-a-course)
   * [Get course description](https://github.com/fourth-idiot/ira/wiki/get-course-description)
   * [Update the course description by an instructor](https://github.com/fourth-idiot/ira/wiki/Update-the-course-description-by-an-instructor)
   * [Add video module to the course](https://github.com/fourth-idiot/ira/wiki/Add-video-module-to-the-course)
