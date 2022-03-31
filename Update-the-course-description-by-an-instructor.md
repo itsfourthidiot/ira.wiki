@@ -7,6 +7,16 @@ Returns json  with course details
 **Method:** `PUT`
 
 **Authorization required:** Yes
+## Request body
+**Example:**
+
+```json
+{
+    
+    "description":"welcome! This is my Software Engineering Course"
+}
+```
+
 
 ## Success Response
 
