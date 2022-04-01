@@ -3,6 +3,7 @@
   * [Sprint 2](https://github.com/fourth-idiot/ira/wiki/Sprint-2)
   * [Sprint 3 - UI Screenshots](https://github.com/fourth-idiot/ira/wiki/Sprint-3-UI-Screenshots)
 * [How to run the project?](https://github.com/fourth-idiot/ira/wiki/How-to-run-the-project%3F)
+* [Sprint 3 UI Screenshots](https://github.com/fourth-idiot/ira/wiki/Sprint-3-UI-Screenshots)
 * Back-end API documentation:
   * [Create an instructor account](https://github.com/fourth-idiot/ira/wiki/Create-an-instructor-account)
   * [Login to an instructor account](https://github.com/fourth-idiot/ira/wiki/Login-to-an-instructor-account)
