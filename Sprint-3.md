@@ -1,3 +1,5 @@
+Video demo link: [https://youtu.be/vLdPVqE1Vtc](https://youtu.be/vLdPVqE1Vtc)
+
 ### Front End
 * Instructor can upload video from his/her system [#3](https://github.com/fourth-idiot/ira/issues/3)
 * Instructor can upload quiz to a course [#5](https://github.com/fourth-idiot/ira/issues/5)
