@@ -2,7 +2,7 @@
 
 Returns the course module details for the valid course id and module id.
 
-**URL:** `/courses/:courseId/module/:moduleId`
+**URL:** `/api/course/:courseId/module/:moduleId`
 
 **URL Parameters** : `courseId=[integer]` where `courseId` is the ID of the course and `moduleId=[integer]` where `moduleId` is the ID of the module which needs to be retrieved.
 
