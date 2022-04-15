@@ -2,6 +2,7 @@
   * [Sprint 1](https://github.com/fourth-idiot/ira/wiki/Sprint-1)
   * [Sprint 2](https://github.com/fourth-idiot/ira/wiki/Sprint-2)
   * [Sprint 3](https://github.com/fourth-idiot/ira/wiki/Sprint-3)
+* [CI/CD using GitHub Actions](https://github.com/fourth-idiot/ira/wiki/CI-CD-pipeline-using-GitHub-Actions)
 * [How to run the project?](https://github.com/fourth-idiot/ira/wiki/How-to-run-the-project%3F)
 * [Sprint 3 UI Screenshots](https://github.com/fourth-idiot/ira/wiki/Sprint-3-UI-Screenshots)
 * Back-end API documentation:
