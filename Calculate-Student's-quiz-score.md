@@ -2,7 +2,7 @@
 
 Calculate Student's quiz score 
 
-**URL:** `/student/course/:courseID/module/quiz/score`
+**URL:** `/api/student/course/:courseID/module/quiz/score`
 
 **URL Parameters** : `courseId=[integer]` where `courseId` is the ID of the course to which module needs to be added.
 
