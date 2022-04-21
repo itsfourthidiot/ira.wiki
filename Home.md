@@ -1,4 +1,4 @@
-Welcome to the ira wiki!
+Welcome to the ira wiki! check our application at [https://iraelearning.com](https://iraelearning.com)
 ## Table of Contents
 * Sprint Progress:
   * [Sprint 1](https://github.com/fourth-idiot/ira/wiki/Sprint-1)
