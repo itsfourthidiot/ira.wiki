@@ -7,7 +7,7 @@
 * [CI/CD using GitHub Actions](https://github.com/fourth-idiot/ira/wiki/CI-CD-pipeline-using-GitHub-Actions)
 * [How to run the project?](https://github.com/fourth-idiot/ira/wiki/How-to-run-the-project%3F)
 * [Sprint 3 UI Screenshots](https://github.com/fourth-idiot/ira/wiki/Sprint-3-UI-Screenshots)
-* Back-end API documentation:
+* [Back-end API documentation](https://github.com/fourth-idiot/ira/wiki/REST-API-Documentation)
   * [Create an instructor account](https://github.com/fourth-idiot/ira/wiki/Create-an-instructor-account)
   * [Login to an instructor account](https://github.com/fourth-idiot/ira/wiki/Login-to-an-instructor-account)
   * [Create a student account](https://github.com/fourth-idiot/ira/wiki/Create-a-student-account)
